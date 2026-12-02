@@ -1,5 +1,11 @@
 # client-changelog
 
+[![npm version](https://img.shields.io/npm/v/client-changelog)](https://www.npmjs.com/package/client-changelog)
+[![npm downloads](https://img.shields.io/npm/dm/client-changelog)](https://www.npmjs.com/package/client-changelog)
+[![CI](https://github.com/anasaran05/client-changelog/actions/workflows/ci.yml/badge.svg)](https://github.com/anasaran05/client-changelog/actions/workflows/ci.yml)
+[![license: MIT](https://img.shields.io/npm/l/client-changelog)](LICENSE)
+[![node](https://img.shields.io/node/v/client-changelog)](https://nodejs.org)
+
 **Client-readable monthly changelogs, cross-checked against git.**
 
 Keep one plain-English Markdown file per month for the website (or app) you maintain for a client.
